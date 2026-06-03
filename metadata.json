@@ -1,0 +1,6 @@
+{
+  "name": "ISO & Manual Tolerance Calculator",
+  "description": "Heavy engineering tool for calculating ISO standard and manual tolerances for shafts and holes, supporting sizes up to 3150mm with live deviation plotting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
